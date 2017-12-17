@@ -1,1 +1,3 @@
-Welcome to the Java_note wiki!
+### Purpose
+
+This is 'note program' which is for note something that you want.
